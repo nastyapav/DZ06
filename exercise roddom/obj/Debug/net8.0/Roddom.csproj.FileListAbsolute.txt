@@ -1,0 +1,15 @@
+C:\Users\Анастасия\source\repos\exercise roddom\bin\Debug\net8.0\Roddom.exe
+C:\Users\Анастасия\source\repos\exercise roddom\bin\Debug\net8.0\Roddom.deps.json
+C:\Users\Анастасия\source\repos\exercise roddom\bin\Debug\net8.0\Roddom.runtimeconfig.json
+C:\Users\Анастасия\source\repos\exercise roddom\bin\Debug\net8.0\Roddom.dll
+C:\Users\Анастасия\source\repos\exercise roddom\bin\Debug\net8.0\Roddom.pdb
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.AssemblyInfoInputs.cache
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.AssemblyInfo.cs
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.csproj.CoreCompileInputs.cache
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.sourcelink.json
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.dll
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\refint\Roddom.dll
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.pdb
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\Roddom.genruntimeconfig.cache
+C:\Users\Анастасия\source\repos\exercise roddom\obj\Debug\net8.0\ref\Roddom.dll
